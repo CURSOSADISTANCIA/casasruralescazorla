@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Rural Maylu - Pozo Alcón (Sur de Cazorla)</title>
+    <style>
+        /* ESTILOS GLOBALES e INSPIRACIÓN EN EL SUR DE CAZORLA */
+        :root {
+            --verde-oliva: #3b5323;
+            --verde-claro: #556b2f;
+            --tierra-arcilla: #a0522d;
+            --crema-suave: #faf7f2;
+            --oscuro: #2c2c2c;
+            --blanco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--crema-suave);
+            color: var(--oscuro);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .btn-reserva {
+            background-color: var(--tierra-arcilla);
+            color: var(--blanco);
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease, transform 0.2s ease;
+            display: inline-block;
+        }
+
+        .btn-reserva:hover {
+            background-color: var(--verde-oliva);
+            transform: translateY(-2px);
+        }
+
+        /* CABECERA Y NAVEGACIÓN */
+        header {
+            background-color: var(--blanco);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo h1 {
+            color: var(--verde-oliva);
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .nav-links a:hover {
+            color: var(--verde-oliva);
+            font-weight: 600;
+        }
+
+        /* BANNER PRINCIPAL (HERO) */
+        .hero {
+            background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://unsplash.com');
+            background-size: cover;
+            background-position: center;
+            height: 65vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--blanco);
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 {
+            font-size: 52px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 25px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        /* BIENVENIDA Y ENTORNO */
+        .bienvenida {
+            padding: 70px 0;
+            text-align: center;
+        }
+
+        .bienvenida h2 {
+            color: var(--verde-oliva);
+            font-size: 34px;
+            margin-bottom: 20px;
+        }
+
+        .bienvenida p {
+            max-width: 850px;
+            margin: 0 auto 15px;
+            font-size: 17.5px;
+            color: #4a4a4a;
+        }
+
+        /* ALOJAMIENTOS */
+        .alojamientos {
+            padding: 20px 0 70px;
+        }
+
+        .seccion-titulo {
+            text-align: center;
+            color: var(--verde-oliva);
+            font-size: 30px;
+            margin-bottom: 45px;
+            position: relative;
+        }
+
+        .seccion-titulo::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background-color: var(--tierra-arcilla);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .grid-casas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+        }
+
+        .casa-card {
+            background-color: var(--blanco);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .casa-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .casa-info {
+            padding: 25px;
+        }
+
+        .casa-info h3 {
+            margin-bottom: 10px;
+            color: var(--verde-claro);
+            font-size: 22px;
+        }
+
+        .casa-capacidad {
+            display: inline-block;
+            background-color: #f0f4ee;
+            color: var(--verde-oliva);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13.5px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .casa-detalles {
+            margin-bottom: 20px;
+            font-size: 15px;
+            color: #606060;
+        }
+
+        /* SERVICIOS EXCLUSIVOS */
+        .servicios {
+            background-color: var(--verde-oliva);
+            color: var(--blanco);
+            padding: 70px 0;
+        }
+
+        .servicios .seccion-titulo {
+            color: var(--blanco);
+        }
+
+        .servicios .seccion-titulo::after {
+            background-color: var(--blanco);
+        }
+
+        .grid-servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .servicio-item {
+            padding: 25px;
+            background-color: rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .servicio-item .icono {
+            font-size: 32px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .servicio-item h4 {
+            margin-bottom: 10px;
+            font-size: 19px;
+            letter-spacing: 0.5px;
+        }
+
+        .servicio-item p {
+            font-size: 14.5px;
+            opacity: 0.85;
+        }
+
+        /* CONTACTO, RESERVAS Y DATOS */
+        .contacto {
+            padding: 70px 0;
+        }
+
+        .contacto-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 50px;
+        }
+
+        .contacto-info h3, .contacto-formulario h3 {
+            color: var(--verde-oliva);
+            margin-bottom: 20px;
+            font-size: 26px;
+        }
+
+        .contacto-info p {
+            margin-bottom: 18px;
+            font-size: 16.5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contacto-info strong {
+            color: var(--tierra-arcilla);
+        }
+
+        .aviso-reserva {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fff8e1;
+            border-left: 5px solid #ffb300;
+            color: #b78103;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .entorno-links {
+            margin-top: 25px;
+            font-size: 15px;
+            color: #555;
+        }
+
+        .entorno-links ul {
+            list-style: none;
+            margin-top: 8px;
+        }
+
+        .entorno-links li {
+            margin-bottom: 6px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .entorno-links li::before {
+            content: '🌿';
+            position: absolute;
+            left: 0;
+            font-size: 12px;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background-color: var(--oscuro);
+            color: #b0b0b0;
+            text-align: center;
+            padding: 25px 0;
+            font-size: 14px;
+            border-top: 4px solid var(--tierra-arcilla);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; 
+            }
+            .hero h2 {
+                font-size: 36px;
+            }
+            .hero p {
+                font-size: 18px;
+            }
+            .contacto-wrapper {
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <h1>Casa Rural Maylu</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#alojamientos">Alojamientos</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#contacto" class="btn-reserva" style="padding: 8px 18px; font-size: 14px;">Reservar Ya</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BANNER HERO -->
+    <section id="inicio" class="hero">
+        <h2>Casa Rural Maylu</h2>
+        <p>Tu descanso perfecto en Pozo Alcón, el corazón del Sur de Cazorla</p>
+        <a href="#contacto" class="btn-reserva">Solicitar Petición de Reserva</a>
+    </section>
+
+    <!-- BIENVENIDA -->
+    <section class="container bienvenida">
+        <h2>Bienvenidos a un Entorno Privilegiado</h2>
+        
