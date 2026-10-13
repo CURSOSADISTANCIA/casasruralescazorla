@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Rural Ciprés: apartamento para 2 en Sierra de Cazorla</title>
+<meta name="description" content="Casa Rural Ciprés, apartamento para 2 personas a 7 km de Cazorla con chimenea, aire acondicionado y WiFi. Reserva directa por WhatsApp con el propietario.">
+<meta name="theme-color" content="#000000">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"LodgingBusiness","name":"Casa Rural Ciprés","description":"Apartamento rural para 2 personas a 7 km de Cazorla, con chimenea, aire acondicionado y WiFi.","address":{"@type":"PostalAddress","streetAddress":"Carretera de la Sierra, km 21,4","addressLocality":"Burunchel, La Iruela","addressRegion":"Jaén","postalCode":"23479","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":37.937943,"longitude":-2.956693},"priceRange":"Desde 60 EUR","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Chimenea","value":true},{"@type":"LocationFeatureSpecification","name":"Aire acondicionado","value":true},{"@type":"LocationFeatureSpecification","name":"WiFi","value":true},{"@type":"LocationFeatureSpecification","name":"Piscina","value":true},{"@type":"LocationFeatureSpecification","name":"Barbacoa","value":true},{"@type":"LocationFeatureSpecification","name":"Aparcamiento gratuito","value":true}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Para cuántas personas es la Casa Rural Ciprés?","acceptedAnswer":{"@type":"Answer","text":"Es un apartamento para 2 personas."}},
+{"@type":"Question","name":"¿Dónde está la Casa Rural Ciprés?","acceptedAnswer":{"@type":"Answer","text":"En Burunchel, en La Iruela (Jaén), a 7 km de Cazorla y a la entrada del Parque Natural de las Sierras de Cazorla, Segura y Las Villas."}},
+{"@type":"Question","name":"¿Qué incluye el alojamiento?","acceptedAnswer":{"@type":"Answer","text":"El apartamento tiene chimenea, aire acondicionado y WiFi. El complejo cuenta con piscinas, solárium, barbacoa, jardín y aparcamiento gratuito."}},
+{"@type":"Question","name":"¿Cuánto cuesta una noche?","acceptedAnswer":{"@type":"Answer","text":"Desde 60 € por noche. El precio final depende de las fechas, así que consúltalo por WhatsApp."}},
+{"@type":"Question","name":"¿Cómo se reserva?","acceptedAnswer":{"@type":"Answer","text":"Escribe por WhatsApp al propietario con tus fechas y consulta la disponibilidad."}}
+]}]}
+</script>
+<style>
+:root{--negro:#000;--tinta:#f4f4f0;--lima:#c6ff00;--magenta:#ff1fb4;--azul:#00a2ff;--azul-txt:#00131f;--panel:#15151a}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--negro);color:var(--tinta);font:1rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:62rem;margin-inline:auto;padding-inline:1.25rem}
+h1,h2{margin:0;font-family:"Arial Black","Segoe UI Black",Impact,system-ui,sans-serif;font-weight:900;line-height:1.08;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,7.2vw,3.9rem);color:var(--lima);text-shadow:0 0 .5rem rgba(198,255,0,.55),0 0 1.8rem rgba(198,255,0,.3)}
+h2{font-size:clamp(1.5rem,4.6vw,2.2rem);margin-bottom:1.1rem}
+p{max-width:62ch;margin:0 0 1rem}
+a{color:var(--lima)}
+a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero{display:grid;gap:2rem;align-items:center;padding-block:2.5rem 1.5rem}
+@media(min-width:760px){.hero{grid-template-columns:1.3fr .7fr}}
+.lead{font-size:1.15rem;margin:1.1rem 0}
+.precio{display:inline-block;margin:0 0 1.3rem;padding:.35rem .9rem;border:2px solid var(--magenta);border-radius:.4rem;color:var(--magenta);font-weight:800;text-shadow:0 0 .6rem rgba(255,31,180,.6)}
+.arte{width:100%;max-width:19rem;justify-self:center;filter:drop-shadow(0 0 6px rgba(255,31,180,.65))}
+main section{padding-block:2rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14.5rem,1fr));margin:0 0 1.2rem;padding:0;list-style:none}
+.card{padding:1.1rem 1.2rem;background:var(--panel);border:2px solid var(--c);border-radius:.9rem;box-shadow:0 0 1rem var(--glow)}
+.card strong{display:block;margin-bottom:.15rem;color:var(--c);font-size:1.1rem}
+.lima{--c:var(--lima);--glow:rgba(198,255,0,.28)}
+.magenta{--c:var(--magenta);--glow:rgba(255,31,180,.28)}
+details{margin:0 0 .8rem;padding:.9rem 1.1rem;background:var(--panel);border:2px solid var(--azul);border-radius:.8rem}
+summary{cursor:pointer;font-weight:700}
+details[open] summary{color:var(--azul)}
+details p{margin:.7rem 0 0}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;background:var(--azul);color:var(--azul-txt);font-size:1.15rem;font-weight:800;text-decoration:none;border-radius:999px;box-shadow:0 0 1.2rem var(--azul),0 0 2.6rem rgba(0,162,255,.55);animation:pulso 2.4s ease-in-out infinite}
+.btn:hover{filter:brightness(1.12)}
+.ic{width:1.5rem;height:1.5rem;fill:currentColor}
+.flota{position:fixed;right:1rem;bottom:1rem;z-index:9;padding:1.1rem 1.7rem;font-size:1.25rem}
+.cierre{padding:2rem 1.4rem;border:2px solid var(--lima);border-radius:1rem;box-shadow:0 0 1.4rem rgba(198,255,0,.28)}
+.pie{padding-block:1rem 6rem;color:#b9b9b3;font-size:.9rem}
+@keyframes pulso{50%{box-shadow:0 0 1.8rem var(--azul),0 0 4rem rgba(0,162,255,.8)}}
+@media(prefers-reduced-motion:reduce){.btn{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- PENDIENTE: cambia 34XXXXXXXXX por el WhatsApp del propietario (con 34 delante, sin + ni espacios). Aparece 3 veces. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ic" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/></symbol></svg>
+
+<header class="hero wrap">
+  <div>
+    <h1>Casa Rural Ciprés, apartamento para 2 en la Sierra de Cazorla</h1>
+    <p class="lead">Apartamento rural para dos personas a 7 km de Cazorla, con chimenea, aire acondicionado y WiFi. Reservas directamente con el propietario por WhatsApp.</p>
+    <p class="precio">Desde 60 € por noche</p>
+    <p><a class="btn" href="https://wa.me/34XXXXXXXXX?text=Hola%2C%20quiero%20reservar%20Casa%20Rural%20Cipr%C3%A9s"><svg class="ic" aria-hidden="true"><use href="#ic"/></svg>Reservar por WhatsApp</a></p>
+  </div>
+  <svg class="arte" viewBox="0 0 300 360" role="img" aria-label="Silueta en neón de un ciprés, la sierra y la luna" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="228" cy="70" r="28" stroke="#00a2ff"/>
+    <path d="M0 300 60 240l40 30 70-70 60 60 70-45" stroke="#c6ff00"/>
+    <path d="M150 20c36 70 52 150 42 270H108C98 170 114 90 150 20zM150 290v50" stroke="#ff1fb4"/>
+  </svg>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="h-apto">
+    <h2 id="h-apto">Qué incluye el apartamento</h2>
+    <ul class="grid lima">
+      <li class="card"><strong>Para 2 personas</strong>Apartamento rural para dos huéspedes.</li>
+      <li class="card"><strong>Chimenea</strong>Para las noches frías de la sierra.</li>
+      <li class="card"><strong>Aire acondicionado</strong>Confort en cualquier época del año.</li>
+      <li class="card"><strong>WiFi</strong>Conexión disponible en el apartamento.</li>
+      <li class="card"><strong>A 7 km de Cazorla</strong>Junto a la entrada del Parque Natural.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-complejo">
+    <h2 id="h-complejo">El complejo y su entorno</h2>
+    <ul class="grid magenta">
+      <li class="card"><strong>Dos piscinas</strong>Una grande y otra pequeña.</li>
+      <li class="card"><strong>Solárium</strong>Con tumbonas y sombrillas.</li>
+      <li class="card"><strong>Barbacoa y jardín</strong>Para disfrutar del exterior.</li>
+      <li class="card"><strong>Aparcamiento gratuito</strong>Sin coste para los huéspedes.</li>
+      <li class="card"><strong>Vistas a la sierra</strong>Rodeado de árboles, con vistas a la Sierra de Cazorla.</li>
+    </ul>
+    <p>El complejo está a la entrada del Parque Natural de las Sierras de Cazorla, Segura y Las Villas, en un paraje con mucha vegetación.</p>
+  </section>
+
+  <section aria-labelledby="h-donde">
+    <h2 id="h-donde">Dónde está</h2>
+    <p>Carretera de la Sierra, km 21,4, Burunchel (La Iruela, Jaén), a 7 km de Cazorla.</p>
+    <p><a href="https://www.google.com/maps?q=37.937943,-2.956693" target="_blank" rel="noopener">Ver en el mapa</a></p>
+  </section>
+
+  <section aria-labelledby="h-faq">
+    <h2 id="h-faq">Preguntas frecuentes</h2>
+    <details><summary>¿Para cuántas personas es la Casa Rural Ciprés?</summary><p>Es un apartamento para 2 personas.</p></details>
+    <details><summary>¿Dónde está la Casa Rural Ciprés?</summary><p>En Burunchel, en La Iruela (Jaén), a 7 km de Cazorla y a la entrada del Parque Natural de las Sierras de Cazorla, Segura y Las Villas.</p></details>
+    <details><summary>¿Qué incluye el alojamiento?</summary><p>El apartamento tiene chimenea, aire acondicionado y WiFi. El complejo cuenta con piscinas, solárium, barbacoa, jardín y aparcamiento gratuito.</p></details>
+    <details><summary>¿Cuánto cuesta una noche?</summary><p>Desde 60 € por noche. El precio final depende de las fechas, así que consúltalo por WhatsApp.</p></details>
+    <details><summary>¿Cómo se reserva?</summary><p>Escribe por WhatsApp al propietario con tus fechas y consulta la disponibilidad.</p></details>
+  </section>
+
+  <section aria-labelledby="h-reserva">
+    <div class="cierre">
+      <h2 id="h-reserva">¿Quieres reservar la Casa Rural Ciprés?</h2>
+      <p>Escribe al propietario por WhatsApp, dile tus fechas y consulta la disponibilidad.</p>
+      <p><a class="btn" href="https://wa.me/34XXXXXXXXX?text=Hola%2C%20quiero%20reservar%20Casa%20Rural%20Cipr%C3%A9s"><svg class="ic" aria-hidden="true"><use href="#ic"/></svg>Escribir al propietario</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie wrap">
+  <p>Más alojamientos: <a href="https://casas-rurales-en-sierra-de-cazorla.vercel.app/">casas rurales en la Sierra de Cazorla</a>.</p>
+  <p>Cookies: esta página no usa cookies propias ni de análisis. Al pulsar WhatsApp o el mapa sales a servicios externos con sus propias políticas.</p>
+</footer>
+
+<a class="btn flota" href="https://wa.me/34XXXXXXXXX?text=Hola%2C%20quiero%20reservar%20Casa%20Rural%20Cipr%C3%A9s" aria-label="Escribir por WhatsApp al propietario"><svg class="ic" aria-hidden="true"><use href="#ic"/></svg>WhatsApp</a>
+</body>
+</html>
