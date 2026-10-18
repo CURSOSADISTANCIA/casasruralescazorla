@@ -1,382 +1,48 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Casa Rural Palomar - Alojamiento con Encanto Tradicional</title>
-    <style>
-        /* ESTILOS GLOBALES E INSPIRACIÓN RÚSTICA TRADICIONAL */
-        :root {
-            --marron-palomar: #6e473b;
-            --marron-claro: #8c5e4f;
-            --verde-campo: #4a5d4e;
-            --crema-piedra: #faf6f0;
-            --oscuro: #333333;
-            --blanco: #ffffff;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background-color: var(--crema-piedra);
-            color: var(--oscuro);
-            line-height: 1.6;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .btn-reserva {
-            background-color: var(--marron-palomar);
-            color: var(--blanco);
-            padding: 12px 25px;
-            border-radius: 5px;
-            font-weight: bold;
-            transition: background 0.3s ease, transform 0.2s ease;
-            display: inline-block;
-        }
-
-        .btn-reserva:hover {
-            background-color: var(--verde-campo);
-            transform: translateY(-2px);
-        }
-
-        /* CABECERA Y NAVEGACIÓN */
-        header {
-            background-color: var(--blanco);
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 0;
-        }
-
-        .logo h1 {
-            color: var(--marron-palomar);
-            font-size: 26px;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 20px;
-            align-items: center;
-        }
-
-        .nav-links a:hover {
-            color: var(--marron-palomar);
-            font-weight: 600;
-        }
-
-        /* BANNER PRINCIPAL (HERO) */
-        .hero {
-            background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://unsplash.com');
-            background-size: cover;
-            background-position: center;
-            height: 65vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            color: var(--blanco);
-            text-align: center;
-            padding: 0 20px;
-        }
-
-        .hero h2 {
-            font-size: 52px;
-            margin-bottom: 10px;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
-        }
-
-        .hero p {
-            font-size: 22px;
-            margin-bottom: 25px;
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
-        }
-
-        /* BIENVENIDA Y ENTORNO */
-        .bienvenida {
-            padding: 70px 0;
-            text-align: center;
-        }
-
-        .bienvenida h2 {
-            color: var(--marron-palomar);
-            font-size: 34px;
-            margin-bottom: 20px;
-        }
-
-        .bienvenida p {
-            max-width: 850px;
-            margin: 0 auto 15px;
-            font-size: 17.5px;
-            color: #4a4a4a;
-        }
-
-        /* ALOJAMIENTOS */
-        .alojamientos {
-            padding: 20px 0 70px;
-        }
-
-        .seccion-titulo {
-            text-align: center;
-            color: var(--marron-palomar);
-            font-size: 30px;
-            margin-bottom: 45px;
-            position: relative;
-        }
-
-        .seccion-titulo::after {
-            content: '';
-            width: 60px;
-            height: 3px;
-            background-color: var(--verde-campo);
-            position: absolute;
-            bottom: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-        }
-
-        .grid-casas {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 35px;
-        }
-
-        .casa-card {
-            background-color: var(--blanco);
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .casa-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
-        }
-
-        .casa-info {
-            padding: 25px;
-        }
-
-        .casa-info h3 {
-            margin-bottom: 10px;
-            color: var(--marron-claro);
-            font-size: 22px;
-        }
-
-        .casa-capacidad {
-            display: inline-block;
-            background-color: #f7ede2;
-            color: var(--marron-palomar);
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 13.5px;
-            font-weight: bold;
-            margin-bottom: 15px;
-        }
-
-        .casa-detalles {
-            margin-bottom: 20px;
-            font-size: 15px;
-            color: #606060;
-        }
-
-        /* SERVICIOS EXCLUSIVOS */
-        .servicios {
-            background-color: var(--marron-palomar);
-            color: var(--blanco);
-            padding: 70px 0;
-        }
-
-        .servicios .seccion-titulo {
-            color: var(--blanco);
-        }
-
-        .servicios .seccion-titulo::after {
-            background-color: var(--blanco);
-        }
-
-        .grid-servicios {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 30px;
-            text-align: center;
-        }
-
-        .servicio-item {
-            padding: 25px;
-            background-color: rgba(255, 255, 255, 0.08);
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .servicio-item .icono {
-            font-size: 32px;
-            margin-bottom: 12px;
-            display: block;
-        }
-
-        .servicio-item h4 {
-            margin-bottom: 10px;
-            font-size: 19px;
-            letter-spacing: 0.5px;
-        }
-
-        .servicio-item p {
-            font-size: 14.5px;
-            opacity: 0.85;
-        }
-
-        /* CONTACTO, RESERVAS Y DATOS */
-        .contacto {
-            padding: 70px 0;
-        }
-
-        .contacto-wrapper {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 50px;
-        }
-
-        .contacto-info h3, .contacto-formulario h3 {
-            color: var(--marron-palomar);
-            margin-bottom: 20px;
-            font-size: 26px;
-        }
-
-        .contacto-info p {
-            margin-bottom: 18px;
-            font-size: 16.5px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .contacto-info strong {
-            color: var(--verde-campo);
-        }
-
-        .aviso-reserva {
-            margin-top: 30px;
-            padding: 20px;
-            background-color: #fff8e1;
-            border-left: 5px solid #ffb300;
-            color: #b78103;
-            border-radius: 4px;
-            font-weight: 500;
-        }
-
-        .entorno-links {
-            margin-top: 25px;
-            font-size: 15px;
-            color: #555;
-        }
-
-        .entorno-links ul {
-            list-style: none;
-            margin-top: 8px;
-        }
-
-        .entorno-links li {
-            margin-bottom: 6px;
-            padding-left: 15px;
-            position: relative;
-        }
-
-        .entorno-links li::before {
-            content: '🪶';
-            position: absolute;
-            left: 0;
-            font-size: 12px;
-        }
-
-        /* PIE DE PÁGINA */
-        footer {
-            background-color: var(--oscuro);
-            color: #b0b0b0;
-            text-align: center;
-            padding: 25px 0;
-            font-size: 14px;
-            border-top: 4px solid var(--marron-palomar);
-        }
-
-        /* RESPONSIVE */
-        @media (max-width: 768px) {
-            .nav-links {
-                display: none; 
-            }
-            .hero h2 {
-                font-size: 36px;
-            }
-            .hero p {
-                font-size: 18px;
-            }
-            .contacto-wrapper {
-                gap: 30px;
-            }
-        }
-    </style>
-</head>
-<body>
-
-    <!-- CABECERA -->
-    <header>
-        <div class="container nav-container">
-            <div class="logo">
-                <h1>Casa Rural Palomar</h1>
-            </div>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#alojamientos">Alojamientos</a></li>
-                    <li><a href="#servicios">Servicios</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                    <li><a href="#contacto" class="btn-reserva" style="padding: 8px 18px; font-size: 14px;">Reservar Ya</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- BANNER HERO -->
-    <section id="inicio" class="hero">
-        <h2>Casa Rural Palomar</h2>
-        <p>Un espacio singular de paz, historia y desconexión en plena naturaleza</p>
-        <a href="#contacto" class="btn-reserva">Solicitar Petición de Reserva</a>
-    </section>
-
-    <!-- BIENVENIDA -->
-    <section class="container bienvenida">
-        <h2>Bienvenidos a un Rincón Único</h2>
-
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Casa Rural Palomar para 2-4 personas en Pozo Alcón (Jaén)</title>
+<meta name="description" content="Casa Rural Palomar en Pozo Alcón, junto a la Sierra de Cazorla: 2 dormitorios, chimenea, aire acondicionado y finca con piscina. Desde 70 € la noche.">
+<link rel="canonical" href="https://casas-rurales-en-sierra-de-cazorla.vercel.app/casa-rural-palomar.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website"><meta property="og:title" content="Casa Rural Palomar para 2-4 personas en Pozo Alcón (Jaén)"><meta property="og:description" content="Casa Rural Palomar en Pozo Alcón, junto a la Sierra de Cazorla: 2 dormitorios, chimenea, aire acondicionado y finca con piscina. Desde 70 € la noche."><meta property="og:url" content="https://casas-rurales-en-sierra-de-cazorla.vercel.app/casa-rural-palomar.html">
+<style>
+:root{--tx:#f2f2ee;--mu:#b9b9b2;--cy:#00f0ff;--mg:#ff2bd6;--li:#c8ff00;--wa:#1f5bff}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:var(--tx);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cy)}
+:focus-visible{outline:3px solid var(--li);outline-offset:3px}
+.w{max-width:880px;margin:0 auto;padding:0 18px}
+.hero>img{display:block;width:100%;aspect-ratio:4/3;max-height:68vh;object-fit:cover}
+.hero .t{position:relative;margin-top:-110px;padding-top:110px;background:linear-gradient(transparent,#000 75%)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2rem,7vw,3.3rem);color:#fff;text-shadow:0 0 20px rgba(0,240,255,.6)}
+h2{font-size:clamp(1.45rem,5vw,2rem);color:var(--cy);margin-top:2.2em}
+.bc{margin:0 0 .6em;font-size:.95rem}
+.price{display:inline-block;border:2px solid var(--mg);color:var(--mg);border-radius:999px;padding:.2em .9em;font-weight:700;margin:.2em 0 .8em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:1.2em 0}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 26px;border-radius:14px;font-weight:800;font-size:1.1rem;text-decoration:none}
+.wa{background:var(--wa);color:#fff;box-shadow:0 0 22px rgba(31,91,255,.75)}
+.ca{border:2px solid var(--cy);color:var(--cy)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;padding:0;margin:1.4em 0}
+.facts li{border:2px solid var(--li);border-radius:12px;padding:12px 14px}
+.facts b{display:block;color:var(--li);font-size:1.2rem}
+.cols{display:grid;gap:0 28px}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{position:relative;padding:.3em 0 .3em 1.7em}
+ul.ck li:before{content:"✓";position:absolute;left:0;color:var(--li);font-weight:700}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.gal img:first-child{grid-column:1/-1;aspect-ratio:16/9}
+details{border-bottom:1px solid #333;padding:.8em 0}
+summary{cursor:pointer;font-weight:700;color:#fff}
+details p{margin:.5em 0 0;color:var(--mu)}
+footer{margin-top:3em;padding:1.6em 0 7em;border-top:1px solid #333;color:var(--mu);font-size:.95rem}
+.fl{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;min-height:64px;padding:0 30px;font-size:1.25rem}
+@media(min-width:700px){.cols{grid-template-columns:1fr 1fr}.facts{grid-template-columns:repeat(4,1fr)}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LodgingBusiness", "name": "Casa Rural Palomar", "description": "Casa Rural Palomar en Pozo Alcón, junto a la Sierra de Cazorla: 2 dormitorios, chimenea, aire acondicionado y finca con piscina. Desde 70 € la noche.", "url": "https://casas-rurales-en-sierra-de-cazorla.vercel.app/casa-rural-palomar.html", "telephone": "+34650775202", "priceRange": "Desde 70 €", "petsAllowed": true, "numberOfRooms": 2, "address": {"@type": "PostalAddress", "streetAddress": "Ctra. La Bolera, km 5", "postalCode": "23485", "addressLocality": "Pozo Alcón", "addressRegion": "Jaén", "addressCountry": "ES"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Chimenea", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Wifi", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Piscina", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Barbacoa", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Parque infantil", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Aparcamiento", "value": true}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Para cuántas personas es la Casa Rural Palomar?", "acceptedAnswer": {"@type": "Answer", "text": "Para 4 personas, en dos dormitorios. Una quinta plaza con cama supletoria es posible solo bajo consulta, así que pregunta antes de reservar."}}, {"@type": "Question", "name": "¿Se admiten mascotas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con un pequeño suplemento por noche. Avisa al reservar."}}, {"@type": "Question", "name": "¿Qué hay para los niños?", "acceptedAnswer": {"@type": "Answer", "text": "Parque infantil, piscina, zona deportiva, animales de corral y huerto, todo dentro de una finca vallada. Además, el dormitorio abuhardillado suele ser su favorito."}}, {"@type": "Question", "name": "¿Cuánto cuesta y cuántas noches hay que reservar como mínimo?", "acceptedAnswer": {"@type": "Answer", "text": "Desde 70 € por noche, con estancia mínima de 2 noches. El precio final depende de las fechas y de las personas: consúltalo por WhatsApp."}}, {"@type": "Question", "name": "¿Dónde está la Casa Rural Palomar?", "acceptedAnswer": {"@type": "Answer", "text": "En la carretera de La Bolera, km 5, en Pozo Alcón (Jaén), junto al Parque Natural de las Sierras de Cazorla, Segura y Las Villas."}}]}]}</script>
+</head><body>
+<header class="hero"><img src="data:image/webp;base64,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
