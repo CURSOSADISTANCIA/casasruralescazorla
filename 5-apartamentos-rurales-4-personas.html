@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartamentos 7 Puentes | 4 Personas</title>
+    <style>
+        /* Estilos Base - Fondo Negro */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            padding-bottom: 60px;
+        }
+
+        /* Variables de Colores Fluorescentes */
+        :root {
+            --neon-cyan: #00f0ff;
+            --neon-green: #39ff14;
+            --dark-card: #0d0d0d;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Encabezado */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid var(--neon-cyan);
+            box-shadow: 0 0 15px var(--neon-cyan);
+            margin-bottom: 40px;
+        }
+        header h1 {
+            color: var(--neon-cyan);
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px var(--neon-cyan);
+        }
+        header p {
+            color: var(--neon-green);
+            font-weight: bold;
+            margin-top: 10px;
+            text-shadow: 0 0 5px var(--neon-green);
+        }
+
+        /* Grid de Características Generales */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+        .feature-card {
+            background: var(--dark-card);
+            border: 1px solid var(--neon-green);
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 8px rgba(57, 255, 20, 0.2);
+        }
+        .feature-card h3 {
+            color: var(--neon-green);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-size: 1.1rem;
+        }
+
+        /* Sección de los 5 Apartamentos */
+        .apartments-section h2 {
+            color: var(--neon-cyan);
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            text-shadow: 0 0 8px var(--neon-cyan);
+            border-left: 5px solid var(--neon-cyan);
+            padding-left: 15px;
+        }
+        .apartments-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .apartment-item {
+            background: var(--dark-card);
+            border: 1px solid var(--neon-cyan);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0, 240, 255, 0.15);
+            transition: transform 0.3s;
+        }
+        .apartment-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px var(--neon-cyan);
+        }
+        .apartment-info {
+            padding: 20px;
+        }
+        .apartment-info h3 {
+            color: var(--neon-cyan);
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+        .apartment-info p {
+            color: #aaaaaa;
+            font-size: 0.9rem;
+        }
+
+        /* Galería de Imágenes Flotante */
+        .gallery-section h2 {
+            color: var(--neon-green);
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            text-shadow: 0 0 8px var(--neon-green);
+            border-left: 5px solid var(--neon-green);
+            padding-left: 15px;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .image-card {
+            background: var(--dark-card);
+            border: 1px solid #333333;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .image-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid #333333;
+        }
+        .image-card:hover {
+            border-color: var(--neon-green);
+            box-shadow: 0 0 12px rgba(57, 255, 20, 0.4);
+        }
+        .img-desc {
+            padding: 10px;
+            font-size: 0.85rem;
+            text-align: center;
+            color: #dddddd;
+        }
+
+        /* Botón de Contacto Fijo */
+        .btn-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #000000;
+            color: var(--neon-green);
+            border: 2px solid var(--neon-green);
+            padding: 12px 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 0 15px var(--neon-green);
+            z-index: 1000;
+            transition: all 0.3s;
+        }
+        .btn-whatsapp:hover {
+            background: var(--neon-green);
+            color: #000000;
+            box-shadow: 0 0 25px var(--neon-green);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Encabezado con Licencia Oficial -->
+        <header>
+            <h1>5 Apartamentos para 4 Personas</h1>
+            <p>Apartamentos Turísticos 7 Puentes — Licencia: A/JA/00016</p>
+        </header>
+
+        <!-- Características Comunes de las 5 Viviendas -->
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Climatización</h3>
+                <p>Acondicionadas para invierno y verano (Aire Acondicionado y Calefacción).</p>
+            </div>
+            <div class="feature-card">
+                <h3>Chimenea</h3>
+                <p>Chimenea de leña tradicional en el salón comedor para noches acogedoras.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Distribución</h3>
+                <p>2 Dormitorios (uno de matrimonio y otro con dos camas de 105 cm) + 1 Baño.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Extras</h3>
+                <p>Terraza exterior con vistas a la sierra, Wifi gratis y mascotas pequeñas aceptadas.</p>
+            </div>
+        </div>
+
+        <!-- Listado de los 5 Apartamentos Coquetos -->
+        <div class="apartments-section">
+            <h2>Nuestros 5 Alojamientos Exclusivos</h2>
+            <div class="apartments-list">
+                <div class="apartment-item">
+                    <div class="apartment-info">
+                        <h3>Casa Lavanda</h3>
+                        <p>Apartamento nº 101 — Capacidad máxima para 4 personas.</p>
+                    </div>
+                </div>
+                <div class="apartment-item">
+                    <div class="apartment-info">
+                        <h3>Casa Álamo</h3>
+                        <p>Apartamento nº 102 — Capacidad máxima para 4 personas.</p>
+                    </div>
+                </div>
+                <div class="apartment-item">
+                    <div class="apartment-info">
+                        <h3>Casa Paulonia</h3>
+                        <p>Apartamento nº 103 — Capacidad máxima para 4 personas.</p>
+                    </div>
+                </div>
+                <div class="apartment-item">
+                    <div class="apartment-info">
+                        <h3>Casa Sabina</h3>
+                        <p>Apartamento nº 104 — Capacidad máxima para 4 personas.</p>
+                    </div>
+                </div>
+                <div class="apartment-item">
+                    <div class="apartment-info">
+                        <h3>Casa Noguera</h3>
+                        <p>Apartamento nº 105 — Capacidad máxima para 4 personas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Galería de Imágenes Enlazada -->
+        <div class="gallery-section">
+            <h2>Galería del Confort Interior</h2>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="image_cgqa_7.png" alt="Salón comedor con cocina integrada">
+                    <div class="img-desc">Salón comedor luminoso con cocina integrada y mesa de madera</div>
+                </div>
+                <div class="image-card">
+                    <img src="image_6ii81l.png" alt="Zona de sofá y comedor">
+                    <div class="img-desc">Sofá confortable de tres plazas junto a la zona comedor</div>
+                </div>
+                <div class="image-card">
+                    <img src="image_B5fBBM.png" alt="Chimenea de leña de hierro fundido">
+                    <div class="img-desc">Chimenea de leña de rincón de hierro fundido</div>
+                </div>
+                <div class="image-card">
+                    <img src="image_gMnNOr.png" alt="Dormitorio principal con cama de matrimonio">
+                    <div class="img-desc">Dormitorio principal con cama de matrimonio y armario empotrado</div>
+                </div>
+                <div class="image-card">
+                    <img src="image_B1SgvB.png" alt="Dormitorio doble con dos camas">
+                    <div class="img-desc">Dormitorio doble con dos camas individuales de 105 cm</div>
+                </div>
+                <div class="image-card">
+                    <img src="image_9Ckbfu.png" alt="Cuarto de baño completo">
+                    <div class="img-desc">Cuarto de baño con plato de ducha, mampara de cristal y ventana exterior</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón de Acción Fluorescente -->
+  
