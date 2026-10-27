@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://casasruralescazorla.online/$1",
+      "permanent": true
+    }
+  ]
+}
