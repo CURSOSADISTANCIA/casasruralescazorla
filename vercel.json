@@ -2,7 +2,13 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://casasruralescazorla.online/$1",
+      "has": [
+        {
+          "type": "host",
+          "value": "casas-rurales-en-sierra-de-cazorla.vercel.app"
+        }
+      ],
+      "destination": "https://casasruralescazorla.online",
       "permanent": true
     }
   ]
