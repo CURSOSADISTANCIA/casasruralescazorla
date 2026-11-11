@@ -81,43 +81,74 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
  
 </head>
 <body>
- <!-- Barra de navegación principal (colocar justo debajo de <body>) -->
-<header style="background-color: #ffffff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 1000; font-family: system-ui, -apple-system, sans-serif;">
-  <div style="max-width: 1100px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
-    
-    <!-- Nombre / Logo de la web -->
-    <a href="/" title="Casas Rurales en Sierra de Cazorla" style="font-weight: 700; font-size: 1.15rem; color: #1e3a2f; text-decoration: none;">
-      🌲 Casas Rurales en Sierra de Cazorla
-    </a>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casas rurales en Sierra de Cazorla</title>
 
-    <!-- Enlaces principales -->
-    <nav aria-label="Menú principal">
-      <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px;">
-        <li>
-          <a href="/" style="display: inline-block; padding: 8px 12px; color: #2d3748; text-decoration: none; font-weight: 500; font-size: 0.95rem; border-radius: 6px;">
-            Inicio
-          </a>
-        </li>
-        <li>
-          <a href="/casas-rurales-en-pozo-alcon.html" style="display: inline-block; padding: 8px 12px; color: #2c5e4f; background-color: #f0fdf4; text-decoration: none; font-weight: 600; font-size: 0.95rem; border-radius: 6px;">
-            Pozo Alcón
-          </a>
-        </li>
-        <li>
-          <a href="/casas-rurales-con-piscina-en-sierra-de-cazorla.html" style="display: inline-block; padding: 8px 12px; color: #2d3748; text-decoration: none; font-weight: 500; font-size: 0.95rem; border-radius: 6px;">
-            Con piscina
-          </a>
-        </li>
-        <li>
-          <a href="/casas-rurales-con-chimenea-en-sierra-de-cazorla.html" style="display: inline-block; padding: 8px 12px; color: #2d3748; text-decoration: none; font-weight: 500; font-size: 0.95rem; border-radius: 6px;">
-            Con chimenea
-          </a>
-        </li>
-      </ul>
+<!--
+  CABECERA OSCURA a juego con tu portada (negro verdoso, lima y cian).
+  1) HEAD: pega ese bloque dentro de tu <head>. Evita el destello blanco al cargar y al estirar la página.
+  2) CSS: borra el CSS de tu menú blanco y pega este.
+  3) HEADER: sustituye tu menú blanco por este bloque, justo después de <body>.
+  En cada página pon aria-current="page" solo en el enlace de esa página.
+  Los bloques VISTA PREVIA son solo para ver el resultado: no los copies.
+-->
+
+<!-- 1) HEAD -->
+<meta name="theme-color" content="#020d06">
+<style>html{background:#020d06}</style>
+
+<!-- 2) CSS -->
+<style>
+:root{--cz-lima:#a3e635;--cz-cian:#22d3ee;--cz-menta:#e8fff1;--cz-menta2:#b7e9cb}
+html{scroll-padding-top:6rem}
+.cz-header{position:sticky;top:0;z-index:50;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:rgba(2,13,6,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--cz-lima);box-shadow:0 4px 22px rgba(163,230,53,.28)}
+.cz-header *{box-sizing:border-box}
+.cz-bar{max-width:1100px;margin:0 auto;padding:8px 14px 4px;display:flex;flex-direction:column;gap:4px}
+.cz-marca{color:var(--cz-menta);font-size:1.02rem;font-weight:800;text-decoration:none;text-shadow:0 0 14px rgba(163,230,53,.55)}
+.cz-nav{display:flex;gap:8px;margin:0 -6px;padding:6px 6px 8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cz-nav::-webkit-scrollbar{display:none}
+.cz-nav a{flex:none;padding:7px 14px;border:1px solid rgba(163,230,53,.28);border-radius:999px;background:rgba(163,230,53,.06);color:var(--cz-menta2);font-size:.95rem;font-weight:600;text-decoration:none}
+.cz-nav a[aria-current="page"]{color:var(--cz-lima);border-color:var(--cz-lima);background:rgba(163,230,53,.14);box-shadow:0 0 8px rgba(163,230,53,.45)}
+.cz-nav a:focus-visible{outline:2px solid var(--cz-cian);outline-offset:2px}
+@media (hover:hover){.cz-nav a:hover{color:var(--cz-cian);border-color:var(--cz-cian);box-shadow:0 0 8px rgba(34,211,238,.5)}}
+@media (min-width:760px){.cz-bar{flex-direction:row;align-items:center;justify-content:space-between}.cz-nav{margin:0}}
+</style>
+
+<!-- VISTA PREVIA (no copiar) -->
+<style>
+.cz-demo{margin:20px 14px;padding:26px 20px;border:2px solid var(--cz-lima);border-radius:32px;background:linear-gradient(180deg,#04180b,#020d06);box-shadow:0 0 28px rgba(163,230,53,.22);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--cz-menta2);font-size:1.1rem;line-height:1.6}
+.cz-demo-t{margin-bottom:10px;color:var(--cz-menta);font-size:2rem;font-weight:800;line-height:1.1;text-shadow:0 0 18px rgba(163,230,53,.5)}
+.cz-demo p{margin:0}
+</style>
+</head>
+<body>
+
+<!-- 3) HEADER -->
+<header class="cz-header">
+  <div class="cz-bar">
+    <a class="cz-marca" href="/">🌲 Casas Rurales en Sierra de Cazorla</a>
+    <nav class="cz-nav" aria-label="Principal">
+      <a href="/" aria-current="page">Inicio</a>
+      <a href="/casas-rurales-en-pozo-alcon.html">Pozo Alcón</a>
+      <a href="/casas-rurales-con-piscina-en-sierra-de-cazorla.html">Con piscina</a>
+      <a href="/casas-rurales-con-chimenea-en-sierra-de-cazorla.html">Con chimenea</a>
     </nav>
-
   </div>
 </header>
+
+<!-- VISTA PREVIA (no copiar) -->
+<div class="cz-demo">
+  <div class="cz-demo-t">Casas rurales en Sierra de Cazorla</div>
+  <p>13 alojamientos rurales en la Sierra de Cazorla. Reserva directa con el propietario, sin comisiones.</p>
+</div>
+
+</body>
+</html>
+ 
  
 <div class="w">
 <header class="hero">
