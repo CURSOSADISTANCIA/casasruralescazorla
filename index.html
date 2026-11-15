@@ -251,7 +251,59 @@ html{scroll-padding-top:6rem}
 .cmp td::before{content:attr(data-label) ": ";font-weight:700;color:var(--cmp-fg)}
 }
 </style>
+<!-- Complemento para la home (index.html) · pégalo antes del pie de página · sin H1 -->
+<style>
+.ca-bloque{--v:#39ff88;--c:#2ee6ff;--t:#e6f4ea;--m:#a9cbb5;max-width:860px;margin:32px auto;padding:28px 22px;background:#050c08;border:1px solid #1d6b3b;border-radius:18px;color:var(--t);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box}
+.ca-bloque *{box-sizing:border-box}
+.ca-bloque h2{margin:34px 0 10px;font-size:1.35rem;line-height:1.25;color:var(--v)}
+.ca-bloque h2:first-child{margin-top:0}
+.ca-bloque p{margin:0 0 12px;max-width:70ch}
+.ca-bloque ul{margin:0;padding:0;list-style:none;max-width:70ch}
+.ca-bloque li{position:relative;margin:0 0 10px;padding-left:30px}
+.ca-bloque ul li::before{content:"✔";position:absolute;left:0;top:0;color:var(--v);font-weight:700}
+.ca-bloque strong{color:#fff}
+.ca-bloque a{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+.ca-bloque a:focus-visible{outline:2px solid var(--v);outline-offset:2px}
+.ca-aviso{margin-top:14px;padding:12px 14px;border-left:4px solid var(--c);background:#071a12;color:var(--m);font-size:.95rem;border-radius:0 10px 10px 0}
+.ca-tabla{overflow-x:auto;margin-top:6px}
+.ca-tabla table{width:100%;min-width:520px;border-collapse:collapse;font-size:.95rem}
+.ca-tabla th,.ca-tabla td{padding:10px 12px;text-align:left;border-bottom:1px solid #17462b;vertical-align:top}
+.ca-tabla th{color:var(--c);font-weight:700}
+@media (max-width:520px){.ca-bloque{padding:22px 16px;margin:20px 10px;border-radius:14px}}
+</style>
+<section class="ca-bloque" aria-labelledby="ca-ho-1">
+<h2 id="ca-ho-1">¿Verano o invierno? Elige el alojamiento según la época</h2>
+<p>Todos los alojamientos de esta web tienen piscina comunitaria, admiten mascotas (precio a consultar) y piden una estancia mínima de 2 noches. Lo que cambia es qué te conviene más según cuándo viajes.</p>
+<div class="ca-tabla">
+<table aria-label="Alojamientos según la época">
+<thead><tr><th>Cuándo viajas</th><th>Qué priorizar</th><th>Alojamientos</th></tr></thead>
+<tbody>
+<tr><td>Verano</td><td>Piscina</td><td>Mirador del Llano (piscina individual iluminada) y Apartamento Maylu (piscina de niños), en Pozo Alcón</td></tr>
+<tr><td>Invierno</td><td>Chimenea</td><td>Ciprés, Suite Encina, Cortijo Palomar, Cabaña Helao y apartamentos 7 Puentes: mira <a href="/casas-rurales-con-chimenea-en-sierra-de-cazorla.html">las casas con chimenea</a></td></tr>
+<tr><td>Primavera y otoño</td><td>Rutas y paseos</td><td>Cualquiera: elige por zona</td></tr>
+</tbody>
+</table>
+</div>
 
+<h2>Zona de Cazorla o zona de Pozo Alcón</h2>
+<ul>
+<li><strong>Cerca de Cazorla:</strong> Casa Rural Ciprés y Suite Encina, a 7 km de Cazorla.</li>
+<li><strong>En Pozo Alcón:</strong> Cortijo Palomar, Cabaña Helao, Apartamento Maylu y Mirador del Llano, con el pantano de La Bolera y el Jardín Botánico del Hornico cerca. Más detalles en <a href="/casas-rurales-en-pozo-alcon.html">los alojamientos de Pozo Alcón</a>.</li>
+</ul>
+
+<h2>Antes de reservar: seis comprobaciones</h2>
+<ul>
+<li><strong>Qué incluye el precio:</strong> ropa de cama, toallas, limpieza y leña.</li>
+<li><strong>Piscina:</strong> en qué fechas está abierta.</li>
+<li><strong>Registro turístico:</strong> pide el número del alojamiento y comprueba que figura en el anuncio.</li>
+<li><strong>Cancelación y fianza:</strong> qué se devuelve y cuándo.</li>
+<li><strong>Entrada y salida:</strong> horarios y cómo se entregan las llaves.</li>
+<li><strong>Trato directo:</strong> esta web no gestiona reservas; hablas con el propietario.</li>
+</ul>
+<p class="ca-aviso">Capacidad, servicios y precios los confirma siempre el propietario: pregúntale antes de reservar. No perderse Coto Ríos visitado por mi, es la mejor zona de toda la Sierra de Cazorla. Comer gachas, migas y pistos únicos de la zona, los he probado y son exquisitos.</p>
+<!-- AÑADE AQUÍ 2-3 líneas tuyas que solo sepa alguien de la Sierra (tu época favorita, un consejo para llegar, qué no hay que perderse…). Eso es lo que hará la página única. -->
+</section>
+ 
 <section><p class="gran">Casas rurales sin comisiones, directo con el propietario</p></section>
 
 <section>
