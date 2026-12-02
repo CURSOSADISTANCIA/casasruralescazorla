@@ -339,7 +339,111 @@ html{scroll-padding-top:6rem}
 </tbody>
 </table>
 </div>
+<!-- Pegar justo después de la sección de fichas (#casas). Sin h1. CSS propio con prefijo gs-, no choca con tu diseño. -->
+<section class="gs" id="guia-sierra" aria-labelledby="gs-titulo">
+<style>
+.gs{--papel:#0a110e;--tinta:#eaf4ee;--rio:#38e8ff;--caliza:#26372f;--senal:#c6ff3d;--tarjeta:#111c17;--m:2.25rem;background:var(--papel);color:var(--tinta);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:clamp(2.5rem,6vw,5rem) 1.25rem}
+.gs *,.gs *::before,.gs *::after{box-sizing:border-box}
+.gs-in{max-width:56rem;margin:0 auto}
+.gs h2,.gs h3{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--tinta)}
+.gs h2{font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.12;margin:0 0 1rem;text-shadow:0 0 28px rgba(198,255,61,.3)}
+.gs h3{font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.2;margin:0 0 .6rem}
+.gs h4{font-size:1.1rem;line-height:1.3;margin:0 0 .25rem}
+.gs p{margin:0 0 .9rem;max-width:62ch}
+.gs-lead{font-size:1.15rem}
+.gs a{color:var(--rio);text-decoration-thickness:2px;text-underline-offset:3px}
+.gs a:hover{color:var(--tinta)}
+.gs a:focus-visible{outline:3px solid var(--senal);outline-offset:2px}
+.gs-paso{position:relative;padding-left:calc(var(--m) + 1.25rem);margin-top:2.75rem}
+.gs-paso::before{content:"";position:absolute;left:calc(var(--m)/2 - 3px);top:calc(var(--m) + .35rem);bottom:-2.4rem;width:6px;background:repeating-linear-gradient(180deg,var(--senal) 0 14px,#fff 14px 28px);box-shadow:0 0 0 1px var(--caliza)}
+.gs-ult::before{display:none}
+.gs-n{position:absolute;left:0;top:0;width:var(--m);height:var(--m);display:grid;place-items:center;background:var(--senal);color:#0a110e;font:800 1rem/1 "Trebuchet MS","Segoe UI",system-ui,sans-serif;border-radius:2px}
+.gs-zona{background:var(--tarjeta);border:1px solid var(--caliza);border-left:4px solid var(--rio);border-radius:14px;padding:1rem 1.2rem;margin:1.1rem 0}
+.gs-zona p{margin:0}
+.gs-anio{display:grid;grid-template-columns:11rem 1fr;gap:.9rem 1.25rem;margin:1rem 0 0}
+.gs-anio dt{font-weight:700;border-bottom:3px solid var(--senal);align-self:start;padding-bottom:.1rem;width:max-content;max-width:100%}
+.gs-anio dd{margin:0;max-width:60ch}
+.gs-viaje{list-style:none;margin:1rem 0 0;padding:0}
+.gs-viaje li{padding:.7rem 0;border-bottom:1px dashed var(--caliza)}
+.gs-viaje li:first-child{border-top:1px dashed var(--caliza)}
+.gs-faq{margin:1rem 0 0}
+.gs-faq dt{font-weight:700;margin-top:1.1rem}
+.gs-faq dd{margin:.25rem 0 0;max-width:62ch}
+.gs-cierre{margin-top:2.5rem;font-size:1.1rem}
+.gs-firma{margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--caliza);font-size:.9rem;opacity:.85}
+@media (max-width:640px){.gs{--m:1.9rem;font-size:16px}.gs-anio{grid-template-columns:1fr;gap:.3rem}.gs-anio dd{margin-bottom:.8rem}}
+</style>
+<div class="gs-in">
+<h2 id="gs-titulo">Cómo elegir casa rural en la Sierra de Cazorla: zona, época y tipo de viaje</h2>
+<p class="gs-lead">El Parque Natural de las Sierras de Cazorla, Segura y Las Villas es tan extenso que dormir en un lado o en otro cambia el viaje. Decide estas cuatro cosas en orden y elegir entre las casas rurales de arriba te llevará un minuto.</p>
 
+<section class="gs-paso" aria-labelledby="gs-p1">
+<span class="gs-n" aria-hidden="true">1</span>
+<h3 id="gs-p1">Elige la zona</h3>
+<p>Hay tres formas de vivir la sierra. Ninguna es mejor: depende de si buscas pueblo, naturaleza pura o espacio y piscina.</p>
+<article class="gs-zona">
+<h4>Cazorla y La Iruela</h4>
+<p>Casco antiguo con cuestas, plaza de Santa María y castillo de la Yedra, y a pocos minutos el castillo de La Iruela sobre la roca. Es la zona para cenar fuera y pasear al atardecer. Aquí están la <a href="https://casasruralescazorla.online/casa-rural-cipres.html">casa rural Ciprés</a> y la <a href="https://casasruralescazorla.online/casa-rural-encina.html">Suite Encina</a>, a 7 km de Cazorla.</p>
+</article>
+<article class="gs-zona">
+<h4>Interior del parque: Coto Ríos, Tranco y Borosa</h4>
+<p>El corazón natural de la sierra, con el Centro de Visitantes Torre del Vinagre, el embalse del Tranco y el río Borosa. No hay casas de esta web en esta zona: se visita en una jornada completa en coche, saliendo temprano.</p>
+</article>
+<article class="gs-zona">
+<h4>Sur: Pozo Alcón, La Bolera y Sierra del Pozo</h4>
+<p>La entrada sur del parque, con el pantano de La Bolera y la Sierra del Pozo. Es la zona para quien prioriza espacio y piscina: <a href="https://casasruralescazorla.online/casas-mirador-del-llano.html">Mirador del Llano</a>, el <a href="https://casasruralescazorla.online/apartamento-rural-maylu.html">apartamento Maylu</a>, la <a href="https://casasruralescazorla.online/casa-rural-palomar.html">casa rural Palomar</a> y la <a href="https://casasruralescazorla.online/caba%C3%B1a-helao.html">cabaña Helao</a>. Más detalle en la guía de <a href="https://casasruralescazorla.online/casas-rurales-en-pozo-alcon.html">casas rurales en Pozo Alcón</a>.</p>
+</article>
+</section>
+
+<section class="gs-paso" aria-labelledby="gs-p2">
+<span class="gs-n" aria-hidden="true">2</span>
+<h3 id="gs-p2">Mira la época</h3>
+<dl class="gs-anio">
+<dt>Marzo a mayo</dt>
+<dd>Ríos con más agua, campo verde y temperaturas suaves para las rutas largas. Semana Santa suele llenarse: reserva con tiempo.</dd>
+<dt>Junio a agosto</dt>
+<dd>Calor de día: rutas a primera hora y la tarde para la piscina o el río. El riesgo de incendio es alto, así que respeta las normas del parque.</dd>
+<dt>Septiembre a noviembre</dt>
+<dd>La berrea del ciervo, en septiembre y octubre, y los colores del bosque. Por la noche, chimenea.</dd>
+<dt>Diciembre a febrero</dt>
+<dd>Noches frías, menos gente y chimenea encendida. En cotas altas puede haber nieve o hielo: consulta el estado de las rutas antes de salir. Mira las <a href="https://casasruralescazorla.online/casas-rurales-con-chimenea-en-sierra-de-cazorla.html">casas rurales con chimenea en la Sierra de Cazorla</a>.</dd>
+</dl>
+</section>
+
+<section class="gs-paso" aria-labelledby="gs-p3">
+<span class="gs-n" aria-hidden="true">3</span>
+<h3 id="gs-p3">Piensa con quién viajas</h3>
+<ul class="gs-viaje">
+<li><strong>En pareja:</strong> <a href="https://casasruralescazorla.online/casa-rural-cipres.html">casa rural Ciprés</a>, para 2 personas, desde 60 €/noche.</li>
+<li><strong>Cuatro personas con dos dormitorios:</strong> <a href="https://casasruralescazorla.online/casa-rural-encina.html">Suite Encina</a>, desde 140 €/noche.</li>
+<li><strong>Familia numerosa o varias familias:</strong> los <a href="https://casasruralescazorla.online/5-apartamentos-rurales-7-puentes.html">apartamentos rurales 7 Puentes</a>, cinco casas de nueva construcción, y <a href="https://casasruralescazorla.online/casas-mirador-del-llano.html">Mirador del Llano</a>, tres viviendas de hasta 6-7 personas.</li>
+<li><strong>Niños y piscina:</strong> <a href="https://casasruralescazorla.online/apartamento-rural-maylu.html">apartamento Maylu</a>, con piscina de niños, para 6-7 personas, desde 83 €/noche.</li>
+<li><strong>Escapada sencilla y económica:</strong> <a href="https://casasruralescazorla.online/caba%C3%B1a-helao.html">cabaña Helao</a>, desde 60 €/noche, y <a href="https://casasruralescazorla.online/casa-rural-palomar.html">casa rural Palomar</a>, desde 70 €/noche, ambas para 2-4 personas.</li>
+</ul>
+</section>
+
+<section class="gs-paso gs-ult" aria-labelledby="gs-p4">
+<span class="gs-n" aria-hidden="true">4</span>
+<h3 id="gs-p4">Resuelve las dudas antes de reservar</h3>
+<dl class="gs-faq">
+<dt>¿Cuántas noches conviene quedarse?</dt>
+<dd>Todas las casas piden mínimo 2 noches. Con 3 o 4 te da tiempo a una ruta larga, un día de pueblos y otro de descanso.</dd>
+<dt>¿Hace falta coche?</dt>
+<dd>En la práctica, sí. Pueblos, rutas y alojamientos están repartidos por una zona muy extensa y cada ruta parte de un punto distinto del parque.</dd>
+<dt>¿Se puede venir con niños o con personas mayores?</dt>
+<dd>Sí, con planes cortos: paseos por los cascos antiguos, miradores y los primeros tramos de las rutas. Pregunta en el Centro de Visitantes qué recorridos están abiertos y en qué estado.</dd>
+<dt>¿Qué llevar en la maleta?</dt>
+<dd>Calzado cerrado y cómodo, ropa por capas, chubasquero, gorra y agua. En invierno, abrigo para las noches; en verano, bañador y protección solar.</dd>
+<dt>¿Qué productos probar?</dt>
+<dd>El aceite de oliva virgen extra de la zona, que cuenta con Denominación de Origen Sierra de Cazorla, y platos de cuchara como gachas, migas, pistos o andrajos.</dd>
+</dl>
+</section>
+
+<p class="gs-cierre">Ya tienes zona, época y tipo de viaje: vuelve a <a href="#casas">las casas rurales de la Sierra de Cazorla</a> y escribe al propietario de la que mejor encaje.</p>
+<p class="gs-firma">Guía escrita por Andrés Monge, vecino de la Sierra de Cazorla. Horarios, accesos y estado de las rutas pueden cambiar: confírmalos en el Centro de Visitantes.</p>
+</div>
+</section>
+ 
 <h2>Alojamientos rurales: Zona de Cazorla o zona de Pozo Alcón</h2>
 <ul>
 <li><strong>Cerca de Cazorla:</strong> Casa Rural Ciprés y Suite Encina, a 7 km de Cazorla.</li>
