@@ -256,6 +256,88 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 .ca-tabla th{color:var(--c);font-weight:700}
 @media (max-width:520px){.ca-bloque{padding:22px 16px;margin:20px 10px;border-radius:14px}}
 </style>
+<!-- COMPLEMENTO: pégalo entre las fichas de las casas y las preguntas frecuentes de la subpágina de chimenea. Sin h1, sin fotos y con CSS acotado a .lm -->
+<style>
+.lm{--n:#16110e;--b:#ff5a1f;--l:#ffc933;--h:#f6eee6;position:relative;overflow:hidden;margin:2rem 0;padding:clamp(2rem,6vw,4rem) 1.25rem;background:var(--n);color:var(--h);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left}
+.lm *{box-sizing:border-box}
+.lm-in{max-width:62rem;margin:0 auto}
+.lm h2,.lm h3,.lm h4,.lm p,.lm li{color:var(--h);text-transform:none;text-shadow:none;background:none;border:0}
+.lm h2,.lm h3,.lm h4,.lm strong{font-family:Georgia,"Times New Roman",serif}
+.lm h2{font-size:clamp(1.9rem,6vw,3.1rem);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin:0 0 .6em}
+.lm h3{font-size:clamp(1.5rem,4vw,2rem);line-height:1.15;font-weight:700;color:var(--l);margin:3rem 0 1rem}
+.lm h4{font-size:1.2rem;line-height:1.3;color:var(--l);margin:1.4rem 0 .3rem}
+.lm p{margin:0 0 1em;max-width:44rem}
+.lm a{color:var(--l);text-underline-offset:.2em}
+.lm a:hover{color:var(--b)}
+.lm a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.lm-top{display:grid;gap:1.5rem;align-items:center}
+.lm-fx{width:min(15rem,70%);margin:0 auto;background:radial-gradient(circle at 50% 72%,rgba(255,90,31,.5),transparent 64%)}
+.lm-fx svg{display:block;width:100%}
+.lm-f{transform-box:fill-box;transform-origin:50% 100%;animation:lm-lum 2.4s ease-in-out infinite}
+.lm-g{animation-duration:1.7s;animation-direction:alternate}
+@keyframes lm-lum{0%,100%{transform:scale(1)}50%{transform:scale(1.06,.93)}}
+@media(prefers-reduced-motion:reduce){.lm-f{animation:none}}
+.lm-q{list-style:none;margin:2rem 0 0;padding:0}
+.lm-q li{display:grid;gap:.2rem 1.5rem;margin:0;padding:1rem 0;border-top:1px solid rgba(255,201,51,.4)}
+.lm-q strong{font-size:1.3rem;line-height:1.2;color:var(--l)}
+.lm-o{list-style:none;margin:0;padding:0;counter-reset:lm}
+.lm-o li{counter-increment:lm;display:grid;grid-template-columns:2.6rem 1fr;gap:.9rem;margin:0 0 1rem}
+.lm-o li::before{content:counter(lm);display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--b);color:var(--n);font:700 1.2rem Georgia,serif}
+.lm-fin{margin-top:2rem;font-size:.95rem;opacity:.85}
+@media(min-width:760px){.lm-top{grid-template-columns:1.5fr .5fr}.lm-q li{grid-template-columns:14rem 1fr}}
+</style>
+
+<section class="lm" id="lm-elige" aria-labelledby="lm-t">
+<div class="lm-in">
+
+<div class="lm-top">
+<div>
+<h2 id="lm-t">Elige tu casa rural con chimenea según cómo viajes</h2>
+<p>No todas las lumbres sirven para lo mismo. Estas son las cinco opciones con chimenea o estufa de leña de la Sierra de Cazorla y Pozo Alcón, ordenadas por el tipo de viaje que haces.</p>
+</div>
+<div class="lm-fx" aria-hidden="true">
+<svg viewBox="0 0 240 260">
+<path d="M20 256V100a100 100 0 0 1 200 0v156" fill="none" stroke="#ffc933" stroke-width="5" stroke-linecap="round"/>
+<path class="lm-f" d="M120 232c-38-4-46-44-24-74 6 20 18 22 22 8-6-28 8-52 30-66-2 30 28 46 26 80-2 30-24 50-54 52z" fill="#ff5a1f"/>
+<path class="lm-f lm-g" d="M120 232c-22-3-30-26-14-48 5 12 12 14 16 5-2-16 6-30 18-37 0 18 16 28 12 48-3 20-16 31-32 32z" fill="#ffc933"/>
+<rect x="58" y="228" width="124" height="16" rx="8" fill="#6b4529"/>
+<rect x="70" y="216" width="100" height="14" rx="7" fill="#85572f"/>
+</svg>
+</div>
+</div>
+
+<ul class="lm-q">
+<li><strong>En pareja</strong><span>La <a href="https://casasruralescazorla.online/casa-rural-cipres.html">casa rural Ciprés</a> es para 2 personas, con chimenea nueva en el salón y aire frío/calor de apoyo, a 7 km de Cazorla. Desde 60 € la noche.</span></li>
+<li><strong>En familia o con otra pareja</strong><span><a href="https://casasruralescazorla.online/casa-rural-encina.html">Suite Encina</a> (chimenea, de 2 a 4 personas, desde 140 €) o el <a href="https://casasruralescazorla.online/casa-rural-palomar.html">cortijo Palomar</a> (estufa de leña, de 2 a 4 personas, desde 70 €).</span></li>
+<li><strong>En grupo</strong><span>Los <a href="https://casasruralescazorla.online/5-apartamentos-rurales-7-puentes.html">apartamentos rurales 7 Puentes</a> son cinco apartamentos de 4 personas, 20 plazas en total, cada uno con su estufa de leña. Desde 120 € la noche.</span></li>
+<li><strong>Con perro</strong><span>Suite Encina, el cortijo Palomar y la <a href="https://casasruralescazorla.online/caba%C3%B1a-helao.html">cabaña Helao</a> admiten mascotas. Confirma las condiciones con el propietario.</span></li>
+<li><strong>Con presupuesto ajustado</strong><span>Ciprés y la cabaña Helao parten de 60 € la noche; Palomar, de 70 €.</span></li>
+<li><strong>En la vertiente sur</strong><span>Palomar y Helao están en Pozo Alcón. Mira también todas las <a href="https://casasruralescazorla.online/casas-rurales-en-pozo-alcon.html">casas rurales en Pozo Alcón</a>.</span></li>
+</ul>
+
+<h3 id="lm-n">Una noche de lumbre, paso a paso</h3>
+<ol class="lm-o">
+<li><span>Al llegar, pide al propietario que te enseñe el tiro, la entrada de aire y dónde está la leña.</span></li>
+<li><span>Antes de cenar, abre el tiro del todo y enciende astillas secas con yesca; nunca uses alcohol ni gasolina.</span></li>
+<li><span>En la sobremesa, con buena brasa, añade troncos gruesos y mantén cerrada la puerta de la estufa.</span></li>
+<li><span>Antes de acostarte, deja que el fuego se consuma, aparta la ropa y no cierres del todo el tiro si quedan brasas.</span></li>
+<li><span>Por la mañana, retira la ceniza solo cuando esté fría y déjala donde indique el propietario.</span></li>
+</ol>
+
+<h3 id="lm-p">Preguntas rápidas antes de elegir</h3>
+<h4>¿Cuál es la casa rural con chimenea más económica?</h4>
+<p>En esta selección, Ciprés (cerca de Cazorla) y la cabaña Helao (Pozo Alcón) parten de 60 € la noche, y Palomar de 70 €. El precio final lo confirma el propietario.</p>
+<h4>¿Qué casa con chimenea sirve para un grupo grande?</h4>
+<p>Los apartamentos 7 Puentes suman 20 plazas en cinco apartamentos independientes de 4 personas, cada uno con su estufa de leña.</p>
+<h4>¿Qué casas con chimenea admiten perro?</h4>
+<p>Suite Encina, el cortijo Palomar y la cabaña Helao admiten mascotas. Pregunta antes de reservar por el suplemento y las normas.</p>
+<h4>¿Puedo alojarme cerca de Cazorla con chimenea?</h4>
+<p>Sí: Ciprés, Suite Encina y los apartamentos 7 Puentes están a 7 km de Cazorla, y todos tienen chimenea o estufa de leña.</p>
+
+<p class="lm-fin">Precios «desde» por noche y orientativos: la disponibilidad y las condiciones las confirma cada propietario. <a href="https://casasruralescazorla.online/">Ver todas las casas rurales en la Sierra de Cazorla</a>.</p>
+
+</div>
+</section>
 
 <section class="txt" id="faq">
   <h2>Preguntas frecuentes sobre casas rurales con chimenea en la Sierra de Cazorla</h2>
