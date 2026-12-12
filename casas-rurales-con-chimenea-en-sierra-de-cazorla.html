@@ -134,6 +134,55 @@ details p{margin-top:.6rem}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 @media(max-width:760px){.wa{justify-content:center}}
 </style>
+ <style>
+  /* --- ARREGLO DE IMÁGENES --- */
+  /* Evita que cualquier imagen o figura se salga de su caja */
+  img, figure {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+    box-sizing: border-box;
+    border-radius: 8px; /* Bordes ligeramente redondeados */
+    object-fit: cover;
+  }
+
+  /* Asegura que las tarjetas contenedoras no desborden */
+  article, .card, .alojamiento-box {
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  /* --- ESTILO DE BOTONES PARA LOS ENLACES --- */
+  .btn-reserva {
+    display: inline-block;
+    background-color: #2e5a36; /* Verde bosque acorde a Cazorla */
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+  }
+
+  .btn-reserva:hover {
+    background-color: #1e3d24; /* Verde más oscuro al pasar el ratón */
+    transform: translateY(-2px);
+  }
+
+  /* Botón secundario para Booking (color azul Booking) */
+  .btn-booking {
+    background-color: #003580;
+  }
+
+  .btn-booking:hover {
+    background-color: #00224f;
+  }
+ </style>
+ 
 </head>
 <body>
 <div class="w">
@@ -183,7 +232,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 <ul class="zch-m"><li>A 7 km de Cazorla</li><li>5 apartamentos</li><li>4 personas cada uno</li><li>Licencia A/JA/00016</li></ul>
 <p>Cinco apartamentos independientes y recientes, cada uno con su propia estufa de leña en el salón y buen aislamiento térmico: ideales para ir en familia o con amigos y disfrutar del silencio invernal a pocos minutos de Cazorla.</p>
 <p class="zch-p">Desde <b>120 €</b> por noche</p>
-<div class="zch-a"><a href="https://casasruralescazorla.online/5-apartamentos-rurales-7-puentes.html">Ver apartamentos 7 Puentes</a></div>
+<div class="zch-a"><a href="https://casasruralescazorla.online/5-apartamentos-rurales-7-puentes.html" class="btn-reserva">Ver apartamentos 7 Puentes</a></div>
 </div>
 </article>
 
@@ -194,7 +243,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 <ul class="zch-m"><li>A 7 km de Cazorla</li><li>2 personas</li><li>Aire frío/calor</li><li>WiFi</li><li>Licencia A/JA/00016</li></ul>
 <p>Alojamiento para parejas con chimenea nueva en el salón y climatización por bomba de calor, ideal para escapadas románticas en los meses fríos cerca de Cazorla.</p>
 <p class="zch-p">Desde <b>60 €</b> por noche</p>
-<div class="zch-a"><a href="https://casasruralescazorla.online/casa-rural-cipres.html">Ver casa rural Ciprés</a></div>
+<div class="zch-a"><a href="https://casasruralescazorla.online/casa-rural-cipres.html" class="btn-reserva">Ver casa rural Ciprés</a></div>
 </div>
 </article>
 
@@ -205,7 +254,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 <ul class="zch-m"><li>A 7 km de Cazorla</li><li>2 a 4 personas</li><li>WiFi</li><li>Admite mascotas</li><li>Licencia A/JA/00016</li></ul>
 <p>Casa suite pensada para el invierno, con una chimenea excelente, WiFi y admisión de mascotas, a 7 km de Cazorla.</p>
 <p class="zch-p">Desde <b>140 €</b> por noche</p>
-<div class="zch-a"><a href="https://casasruralescazorla.online/casa-rural-encina.html">Ver Suite Encina</a></div>
+<div class="zch-a"><a href="https://casasruralescazorla.online/casa-rural-encina.html" class="btn-reserva">Ver Suite Encina</a></div>
 </div>
 </article>
 
@@ -216,7 +265,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 <ul class="zch-m"><li>Pozo Alcón</li><li>2 a 4 personas</li><li>WiFi</li><li>Admite mascotas</li><li>Licencia H/JA/00596</li></ul>
 <p>Cortijo tradicional de la vertiente sur de la sierra, con estufa de leña sobre una pared de piedra en la sala de estar. El perro se admite previa consulta.</p>
 <p class="zch-p">Desde <b>70 €</b> por noche</p>
-<div class="zch-a"><a href="https://casasruralescazorla.online/casa-rural-palomar.html">Ver casa rural Palomar</a></div>
+<div class="zch-a"><a href="https://casasruralescazorla.online/casa-rural-palomar.html" class="btn-reserva">Ver casa rural Palomar</a></div>
 </div>
 </article>
 
@@ -227,7 +276,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 <ul class="zch-m"><li>Arroyo Frío</li><li>5 personas</li><li>2 dormitorios</li><li>Aparcamiento fácil</li></ul>
 <p>Casa muy acogedora con chimenea de ladrillo para caldear las noches de invierno, con 2 camas dobles y una individual y aparcamiento propio.</p>
 <p class="zch-p">Desde <b>125 €</b> por noche</p>
-<div class="zch-a"><a href="https://www.booking.com/hotel/es/apartamentos-el-risquillo-arroyo-frio.es.html" target="_blank" rel="nofollow sponsored noopener">Ver El Risquillo en Booking.com</a></div>
+<div class="zch-a"><a href="https://www.booking.com/hotel/es/apartamentos-el-risquillo-arroyo-frio.es.html" class="btn-reserva" target="_blank" rel="nofollow sponsored noopener">Ver El Risquillo en Booking.com</a></div>
 </div>
 </article>
 
@@ -237,7 +286,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 <h3>Residencial Los Robles con chimenea de piedra en Arroyo Frío</h3>
 <ul class="zch-m"><li>Arroyo Frío</li><li>Reserva en Booking.com</li></ul>
 <p>Alojamiento rural con chimenea de piedra en el comedor y mesa de madera para las sobremesas junto a la lumbre. Fotos, precios y disponibilidad en Booking.com.</p>
-<div class="zch-a"><a href="https://www.booking.com/hotel/es/resideencial-los-robles.es.html" target="_blank" rel="nofollow sponsored noopener">Ver Los Robles en Booking.com</a></div>
+<div class="zch-a"><a href="https://www.booking.com/hotel/es/resideencial-los-robles.es.html" class="btn-reserva" target="_blank" rel="nofollow sponsored noopener">Ver Los Robles en Booking.com</a></div>
 </div>
 </article>
 
@@ -247,7 +296,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offs
 <h3>Casa Antonia con chimenea en Arroyo Frío</h3>
 <ul class="zch-m"><li>Arroyo Frío</li><li>Reserva en Booking.com</li></ul>
 <p>Casa en plena Sierra de Cazorla con chimenea de rincón y campana de obra en el comedor, junto a una mesa de madera. Disponibilidad y precios en Booking.com.</p>
-<div class="zch-a"><a href="https://www.booking.com/hotel/es/casa-antonia-arroyo-frio.es.html" target="_blank" rel="nofollow sponsored noopener">Ver Casa Antonia en Booking.com</a></div>
+<div class="zch-a"><a href="https://www.booking.com/hotel/es/casa-antonia-arroyo-frio.es.html" class="btn-reserva" target="_blank" rel="nofollow sponsored noopener">Ver Casa Antonia en Booking.com</a></div>
 </div>
 </article>
 
