@@ -79,6 +79,94 @@ details p{margin-top:.6rem}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.k,.k.g{grid-column:span 6}.k.g{flex-direction:column;align-items:stretch}.k.g .ph{width:100%}.why{grid-template-columns:1fr 1fr}.wa{justify-content:center}}
 </style>
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cuál es la mejor época del año para alquilar una casa rural en la Sierra de Cazorla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La primavera (abril a junio) y el otoño (septiembre a noviembre) son ideales por el clima templado, el esplendor de los ríos y la berrea del ciervo. El verano es perfecto para casas con piscina y rutas de agua como el río Borosa, mientras que el invierno ofrece paisajes nevados ideales para disfrutar junto a la chimenea."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se admiten mascotas en las casas rurales de Cazorla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, contamos con una amplia selección de casas rurales Pet-Friendly en la Sierra de Cazorla. Muchas disponen de parcelas valladas o entornos naturales abiertos para que tu perro disfrute con seguridad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué casas rurales tienen piscina o jacuzzi privado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Disponemos tanto de casas rurales con piscina privada o compartida para los meses de verano, como de alojamientos rurales con jacuzzi o bañera de hidromasaje climatizada ideales para escapadas románticas durante todo el año."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tienen chimenea y calefacción los alojamientos? ¿Incluyen la leña?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La gran mayoría de nuestras casas rurales están equipadas con chimenea de leña o estufa de pellets y calefacción central. Muchos propietarios incluyen una primera carga de leña gratuita de bienvenida."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuáles son las mejores zonas para alojarse en el Parque Natural?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cazorla pueblo y La Iruela son ideales si buscas ambiente y restaurantes; Arroyo Frío es el corazón turístico junto al río Guadalquivir y las rutas más famosas; mientras que Pozo Alcón o Segura ofrecen mayor tranquilidad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué rutas de senderismo imprescindibles hay cerca de las casas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La ruta estrella es la del Río Borosa (incluyendo la Cerrada de Elías y los túneles). Otras rutas muy recomendadas son la Cerrada del Utrero, el nacimiento del río Guadalquivir y el sendero del río Cerezuelo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay cobertura móvil y conexión WiFi en las casas rurales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La mayoría de los alojamientos en núcleos urbanos como Cazorla, La Iruela o Arroyo Frío cuentan con WiFi gratuito y buena cobertura 4G/5G. En cortijos muy aislados dentro del parque la señal puede ser limitada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo es el acceso en coche hasta las casas rurales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El acceso principal al parque por carreteras como la A-319 está totalmente asfaltado y en buen estado, aunque presenta curvas de montaña. Algunos cortijos aislados tienen tramos finales por carriles forestales transitables."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay alojamientos preparados para grupos grandes y familias con niños?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, ofrecemos cortijos y complejos rurales con capacidad de 6 hasta más de 20 personas, equipados con amplios salones, barbacoas exteriores, zonas ajardinadas seguras para niños y cunas disponibles."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Todos los alojamientos tienen licencia turística oficial y cómo se reserva?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, todos los alojamientos incluidos cuentan con registro oficial de turismo rural de la Junta de Andalucía (códigos VTAR, A/JA o H/JA). Puedes contactar directamente con el propietario sin comisiones o reservar de forma inmediata."
+      }
+    }
+  ]
+}
+ </script>
  
 </head>
 <body>
@@ -325,7 +413,386 @@ html{scroll-padding-top:6rem}
   </script>
  </section>
   
- 
+ <style>
+  :root {
+    --bg-dark: #06070a;
+    --card-bg: #0f1219;
+    --neon-green: #39ff14;
+    --neon-cyan: #00f3ff;
+    --neon-purple: #bc13fe;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+  }
+
+  .cazorla-faq-section {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    padding: 50px 20px;
+    background-image: 
+      radial-gradient(circle at 15% 15%, rgba(57, 255, 20, 0.07) 0%, transparent 45%),
+      radial-gradient(circle at 85% 85%, rgba(0, 243, 255, 0.07) 0%, transparent 45%);
+    border-radius: 16px;
+    box-sizing: border-box;
+  }
+
+  .cazorla-faq-section * {
+    box-sizing: border-box;
+  }
+
+  .faq-wrapper {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+
+  .faq-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .faq-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--neon-green);
+    border: 1px solid var(--neon-green);
+    border-radius: 50px;
+    box-shadow: 0 0 12px rgba(57, 255, 20, 0.3);
+    margin-bottom: 16px;
+  }
+
+  .faq-header h2 {
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    font-weight: 800;
+    margin: 0 0 12px 0;
+    background: linear-gradient(90deg, #ffffff, var(--neon-cyan), var(--neon-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .faq-header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .faq-header a {
+    color: var(--neon-cyan);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--neon-cyan);
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .faq-item {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(0, 243, 255, 0.25);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  }
+
+  .faq-item:hover {
+    border-color: var(--neon-cyan);
+    box-shadow: 0 0 18px rgba(0, 243, 255, 0.2);
+    transform: translateY(-2px);
+  }
+
+  .faq-item.active {
+    border-color: var(--neon-green);
+    box-shadow: 0 0 22px rgba(57, 255, 20, 0.25);
+  }
+
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 20px 24px;
+    text-align: left;
+    color: var(--text-main);
+    font-size: 1.06rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    transition: color 0.3s ease;
+  }
+
+  .faq-question:hover {
+    color: var(--neon-cyan);
+  }
+
+  .faq-item.active .faq-question {
+    color: var(--neon-green);
+    text-shadow: 0 0 10px rgba(57, 255, 20, 0.3);
+  }
+
+  .faq-number {
+    color: var(--neon-cyan);
+    font-family: monospace;
+    font-size: 1rem;
+    margin-right: 10px;
+    font-weight: 700;
+  }
+
+  .faq-item.active .faq-number {
+    color: var(--neon-green);
+  }
+
+  .faq-icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--neon-cyan);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--neon-cyan);
+    font-size: 1.2rem;
+    line-height: 1;
+    transition: all 0.35s ease;
+    box-shadow: 0 0 8px rgba(0, 243, 255, 0.2);
+  }
+
+  .faq-item.active .faq-icon {
+    transform: rotate(45deg);
+    border-color: var(--neon-green);
+    color: var(--bg-dark);
+    background-color: var(--neon-green);
+    box-shadow: 0 0 14px var(--neon-green);
+  }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+
+  .faq-answer-content {
+    padding: 16px 24px 22px 24px;
+    color: var(--text-muted);
+    font-size: 0.96rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .faq-answer-content strong {
+    color: #ffffff;
+  }
+
+  .faq-footer-cta {
+    margin-top: 40px;
+    text-align: center;
+    padding: 26px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #0f1219, #090b10);
+    border: 1px solid rgba(188, 19, 254, 0.4);
+    box-shadow: 0 0 25px rgba(188, 19, 254, 0.15);
+  }
+
+  .faq-footer-cta p {
+    margin: 0 0 16px 0;
+    font-size: 1.05rem;
+  }
+
+  .btn-neon {
+    display: inline-block;
+    padding: 13px 28px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--bg-dark);
+    background-color: var(--neon-green);
+    border-radius: 8px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.5);
+    transition: all 0.3s ease;
+  }
+
+  .btn-neon:hover {
+    background-color: var(--neon-cyan);
+    box-shadow: 0 0 25px rgba(0, 243, 255, 0.8);
+    transform: scale(1.03);
+  }
+
+  @media (max-width: 600px) {
+    .faq-question { padding: 16px 18px; font-size: 0.98rem; }
+    .faq-answer-content { padding: 14px 18px 18px 18px; }
+  }
+ </style>
+  <section class="cazorla-faq-section" id="preguntas-frecuentes">
+  <div class="faq-wrapper">
+    <header class="faq-header">
+      <span class="faq-badge">Guía del Viajero</span>
+      <h2>Preguntas Frecuentes sobre Casas Rurales en Cazorla</h2>
+      <p>Todo lo que necesitas saber antes de reservar en <a href="https://casasruralescazorla.online">casasruralescazorla.online</a></p>
+    </header>
+
+    <div class="faq-list">
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">01.</span>¿Cuál es la mejor época del año para alquilar una casa rural en la Sierra de Cazorla?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            La <strong>primavera (abril a junio)</strong> y el <strong>otoño (septiembre a noviembre)</strong> son ideales por el clima templado, el esplendor de los ríos y la berrea del ciervo. El verano es perfecto para casas con piscina y rutas de agua como el río Borosa, mientras que el invierno ofrece paisajes nevados ideales para disfrutar junto a la chimenea.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">02.</span>¿Se admiten mascotas en las casas rurales de Cazorla?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            Sí, contamos con una amplia selección de <strong>casas rurales Pet-Friendly</strong> en la Sierra de Cazorla. Muchas disponen de parcelas valladas o entornos naturales abiertos para que tu perro disfrute con seguridad.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">03.</span>¿Qué casas rurales tienen piscina o jacuzzi privado?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            Disponemos tanto de casas rurales con <strong>piscina privada o compartida</strong> para los meses de verano, como de alojamientos rurales con <strong>jacuzzi o bañera de hidromasaje</strong> climatizada ideales para escapadas románticas durante todo el año.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">04.</span>¿Tienen chimenea y calefacción los alojamientos? ¿Incluyen la leña?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            La gran mayoría de nuestras casas rurales están equipadas con <strong>chimenea de leña o estufa de pellets</strong> y calefacción central. Muchos propietarios incluyen una primera carga de leña gratuita de bienvenida.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">05.</span>¿Cuáles son las mejores zonas para alojarse en el Parque Natural?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            <strong>Cazorla pueblo y La Iruela</strong> son ideales si buscas ambiente y restaurantes; <strong>Arroyo Frío</strong> es el corazón turístico junto al río Guadalquivir y las rutas más famosas; mientras que <strong>Pozo Alcón o Segura</strong> ofrecen mayor tranquilidad.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">06.</span>¿Qué rutas de senderismo imprescindibles hay cerca de las casas?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            La ruta estrella es la del <strong>Río Borosa</strong> (incluyendo la Cerrada de Elías y los túneles). Otras rutas muy recomendadas son la <strong>Cerrada del Utrero</strong>, el nacimiento del río Guadalquivir y el sendero del río Cerezuelo.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">07.</span>¿Hay cobertura móvil y conexión WiFi en las casas rurales?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            La mayoría de los alojamientos en núcleos urbanos como Cazorla, La Iruela o Arroyo Frío cuentan con <strong>WiFi gratuito y buena cobertura 4G/5G</strong>. En cortijos muy aislados dentro del parque la señal puede ser limitada.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">08.</span>¿Cómo es el acceso en coche hasta las casas rurales?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            El acceso principal al parque por carreteras como la <strong>A-319</strong> está totalmente asfaltado y en buen estado, aunque presenta curvas de montaña. Algunos cortijos aislados tienen tramos finales por carriles forestales transitables.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">09.</span>¿Hay alojamientos preparados para grupos grandes y familias con niños?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            Sí, ofrecemos cortijos y complejos rurales con capacidad de <strong>6 hasta más de 20 personas</strong>, equipados con amplios salones, barbacoas exteriores, zonas ajardinadas seguras para niños y cunas disponibles.
+          </div>
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span><span class="faq-number">10.</span>¿Todos los alojamientos tienen licencia turística oficial y cómo se reserva?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            Sí, todos los alojamientos incluidos cuentan con registro oficial de turismo rural de la Junta de Andalucía (códigos <strong>VTAR, A/JA o H/JA</strong>). Puedes contactar directamente con el propietario sin comisiones o reservar de forma inmediata.
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <footer class="faq-footer-cta">
+      <p>¿Tienes alguna duda específica sobre fechas o disponibilidad en la Sierra de Cazorla?</p>
+      <a href="https://casasruralescazorla.online" class="btn-neon">Ver Casas Rurales Disponibles</a>
+    </footer>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('.cazorla-faq-section .faq-question').forEach(button => {
+    button.addEventListener('click', () => {
+      const faqItem = button.parentElement;
+      const answer = faqItem.querySelector('.faq-answer');
+      const isActive = faqItem.classList.contains('active');
+
+      document.querySelectorAll('.cazorla-faq-section .faq-item').forEach(item => {
+        item.classList.remove('active');
+        item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        item.querySelector('.faq-answer').style.maxHeight = null;
+      });
+
+      if (!isActive) {
+        faqItem.classList.add('active');
+        button.setAttribute('aria-expanded', 'true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+  
 
 
 <section class="fin">
