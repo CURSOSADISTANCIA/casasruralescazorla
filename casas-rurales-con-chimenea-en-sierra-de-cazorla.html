@@ -949,7 +949,29 @@
         </div>
       </article>
     </div>
+<style>
+  .faq-question[aria-expanded="false"] + .faq-answer {
+    display: none !important;
+  }
+  .faq-question[aria-expanded="true"] + .faq-answer {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+</style>
 
+<script>
+  document.addEventListener('click', function (e) {
+    var boton = e.target.closest('.faq-question');
+    if (!boton) return;
+    var abierto = boton.getAttribute('aria-expanded') === 'true';
+    boton.setAttribute('aria-expanded', String(!abierto));
+    var icono = boton.querySelector('.faq-icon');
+    if (icono) icono.textContent = abierto ? '+' : '−';
+  });
+</script>
     <footer class="faq-footer-cta">
       <p>¿Listo para tu escapada de invierno frente al fuego en la Sierra de Cazorla?</p>
       <a href="https://casasruralescazorla.online/casas-rurales-con-chimenea-en-sierra-de-cazorla.html" class="btn-neon">Ver Casas con Chimenea</a>
